@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+/* ── Scrollbar ─────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+.dark ::-webkit-scrollbar-track { background: #060a16; }
+::-webkit-scrollbar-thumb { background: #7c3aed; border-radius: 4px; }
+
+::selection { background: rgba(124,58,237,0.2); color: inherit; }
+
+/* ── Dot grid ──────────────────────────────────── */
+.dot-grid {
+  background-image: radial-gradient(circle, rgba(99,102,241,0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.dark .dot-grid {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.035) 1px, transparent 1px);
+}
+
+/* ── Card — SOLID backgrounds so text is always readable ── */
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 16px rgba(99,102,241,0.05);
+  border-radius: 1rem;
+}
+.dark .card {
+  background: #0e1420;
+  border: 1px solid rgba(255,255,255,0.07);
+  box-shadow: 0 1px 40px rgba(0,0,0,0.35);
+}
+
+/* Legacy alias used by older components */
+.glass-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 16px rgba(99,102,241,0.05);
+}
+.dark .glass-card {
+  background: #0e1420;
+  border: 1px solid rgba(255,255,255,0.07);
+  box-shadow: none;
+}
