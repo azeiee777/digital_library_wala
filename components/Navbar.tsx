@@ -89,7 +89,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-white/98 dark:bg-[#0C1022]/98 backdrop-blur-xl border-b border-indigo-100 dark:border-white/[0.06] py-4 px-4 shadow-xl dark:shadow-none">
+        <div className="md:hidden absolute top-full left-0 right-0 bg-white dark:bg-[#060A16] border-b border-slate-200 dark:border-white/[0.08] py-4 px-4 shadow-xl dark:shadow-black/40">
           <div className="flex flex-col gap-1">
             {navLinks.map((link) => (
               <a
